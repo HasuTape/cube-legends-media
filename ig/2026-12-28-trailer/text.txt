@@ -1,7 +1,7 @@
 Four ways to deal with a sphere:
 
 1. Shoot it.
-2. Do maths at it.
+2. Fly over it.
 3. Hire it.
 4. If it's shiny, run.
 
