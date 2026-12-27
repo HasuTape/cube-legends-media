@@ -1,0 +1,8 @@
+Version 1.0.1 of my indie game is out.
+
+New: installers for Windows and Linux, a proper icon, and menus that no longer yell at you.
+Still broken: Kevin.
+
+What should I fix next?
+
+#cubelegends #devlog #gamedev

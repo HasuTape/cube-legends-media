@@ -1,0 +1,7 @@
+Every gun in my indie game has a shape.
+
+Cube guns hurt spheres. Sphere guns hurt cubes. Tetraed guns hurt everyone.
+
+Kevin has read the rules and left.
+
+#cubelegends #indiegame #gamedev
