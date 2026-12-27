@@ -1,6 +1,7 @@
 Version 1.0.1 of my indie game is out.
 
 New: installers for Windows and Linux, a proper icon, and menus that no longer yell at you.
+Still broken: the spheres. They are still round.
 
 What should I fix next?
 
