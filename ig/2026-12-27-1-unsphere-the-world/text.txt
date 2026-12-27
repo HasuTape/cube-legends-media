@@ -1,5 +1,11 @@
-Unsphere the world.
+Cubes fight spheres in my game. There's no deep reason. If something has to fight a cube, it's obviously going to be a ball.
 
-I'm HasuTapeKg and I'm making Cube Legends, a free indie game where you're a cube and everything round is a problem. New builds, broken builds and Kevin will all end up here.
+I'm HasuTapeKg, from Poland. I started making a simple game in my free time, then I had an idea, then I had about a hundred more and I couldn't stop. Now it's called Cube Legends.
 
-#cubelegends #indiegame #gamedev
+During one test the laser had no cooldown. Very unfair. Very funny. I fixed it, sorry.
+
+The thing I'm proudest of is how nice it feels to play, so go check if I'm right. It's free on Windows, Linux and Android, link in bio.
+
+Then tell me in the comments what you'd change. Silly ideas count. That's how we got here.
+
+#cubelegends #indiegame
